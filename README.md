@@ -1,5 +1,7 @@
 # Vela Maps
 
+🇬🇧 [English version](README.en.md)
+
 Programma opensource progettato da **Peppe CP** con l'aiuto della IA.
 
 Licenza MIT.
